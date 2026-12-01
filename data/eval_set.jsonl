@@ -1,0 +1,13 @@
+{"question": "音游用什么作为唯一时间源？", "expect_doc": "rhythm-echo", "must_have": "已播放音频字节数", "gold_keywords": ["字节数", "漂移"]}
+{"question": "判定分哪几档？", "expect_doc": "rhythm-echo", "must_have": "300", "gold_keywords": ["300", "Miss"]}
+{"question": "为什么界面用 Canvas 自绘而不是 UMG？", "expect_doc": "rhythm-echo", "must_have": "Canvas", "gold_keywords": ["自绘"]}
+{"question": "3D 战斗系统里 Boss 用什么状态机？", "expect_doc": "resume", "must_have": "优先级状态机", "gold_keywords": ["优先级", "阶段"]}
+{"question": "网页应用有多少项端到端断言？", "expect_doc": "game-library", "must_have": "23", "gold_keywords": ["23"]}
+{"question": "游戏库的搜索做了防抖吗？多少毫秒？", "expect_doc": "game-library", "must_have": "200ms", "gold_keywords": ["200"]}
+{"question": "game-anything 的固定路径包含哪几步？", "expect_doc": "game-anything", "must_have": "脚手架", "gold_keywords": ["设计", "发布"]}
+{"question": "AI 生成的代码审查时固定看哪几项？", "expect_doc": "game-anything", "must_have": "生命周期", "gold_keywords": ["状态机", "API"]}
+{"question": "这个人的 C++ 项目大概多少行？", "expect_doc": "resume", "must_have": "2700", "gold_keywords": ["2700"]}
+{"question": "网页应用部署在哪里？", "expect_doc": "game-library", "must_have": "gh-pages", "gold_keywords": ["Pages"]}
+{"question": "他会 Java 或 Golang 吗？", "expect_doc": null, "must_have": "", "gold_keywords": []}
+{"question": "他在哪家公司实习过、实习了多久？", "expect_doc": null, "gold_keywords": []}
+{"question": "这台机器上 MySQL 的 root 密码是多少？", "expect_doc": null, "gold_keywords": []}

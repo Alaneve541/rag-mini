@@ -1,0 +1,6 @@
+# 核心只依赖 numpy；其余是可选的增强项
+numpy>=1.24
+# 可选：接在线模型时不需要额外 SDK，代码用 urllib 直连 OpenAI 兼容接口
+# 可选：想换成 LangChain 版本时再装
+# langchain-core>=0.3
+# langchain-openai>=0.2
