@@ -150,3 +150,35 @@ rag-mini/
 下一步最想做的两件事：接上真模型后重测一遍接地率（模型改写后 `_check_grounding` 会更严格）；把语料换成一个真实文档集（比如某个开源项目的文档），看召回率会掉到多少。
 
 6. **退化路径会选错块**：逐句打分都不够时会退化成「该块里命中词最多的一句」，而选块是按块级词覆盖算的，**不一定是评测集期望的那篇文档**——引用准确率因此从 0.9 掉到 0.8。这个下降是对的惩罚，说明块级选择还需要 rerank 才能稳。
+
+## 在 GitHub 上跑起来
+
+三种方式，从最省事开始：
+
+**1. Codespaces（点了就能跑）**
+仓库页 → `Code` → `Codespaces` → `Create codespace on main`，容器起来后终端执行：
+
+```bash
+make eval
+```
+
+`.devcontainer/devcontainer.json` 已经配好 Python 3.12 与依赖安装，`make eval` 会跑完 13 条评测并打印指标表。
+
+**2. 本地克隆**
+
+```bash
+git clone https://github.com/Alaneve541/rag-mini.git
+cd rag-mini
+./run.sh          # 装依赖 + 跑评测 + 打印报告
+# 或
+make eval
+```
+
+**3. GitHub Actions（自动跑）**
+`.github/workflows/eval.yml` 会在每次 push 和手动触发时跑一遍评测，把报告作为 artifact 上传：
+
+- 触发：`Actions` → `eval` → `Run workflow`
+- 结果：`eval` 这次运行 → `Artifacts` → `eval-report`
+
+> 注：启用这一步需要给本地 `gh` token 补 `workflow` scope：
+> `gh auth refresh -s workflow`（或把 `eval.yml` 直接粘到网页里新建文件）。
